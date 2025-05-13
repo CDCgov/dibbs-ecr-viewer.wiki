@@ -79,7 +79,7 @@ Supported hardware for DIBBs tools includes:
 
 - Linux
 - Windows 10/11
-- Mac (Intel or Apple silicone)
+- Mac (Intel or Apple silicon)
 
 #### Software
 
