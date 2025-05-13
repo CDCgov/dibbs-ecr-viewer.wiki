@@ -225,7 +225,7 @@ Once your changes and tests are ready to submit for review:
    Push your local changes to your forked copy of the repository and [submit a PR](https://help.github.com/articles/using-pull-requests). In the PR, please follow the template provided.
 
  
-See [Code Review Guidelines](/code-review) for more details on the code review process and expectations.
+See [Code Review Guidelines](https://github.com/CDCgov/dibbs-ecr-viewer/wiki/Code-Review-and-PR-Conventions) for more details on the code review process and expectations.
 
 
 ## Credit
