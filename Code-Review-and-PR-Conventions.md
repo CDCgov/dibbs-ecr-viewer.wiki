@@ -26,6 +26,8 @@ In a code review, you should make sure that:
 * The code has been run / smoke tested and it fixes the problem we're trying to solve / is on the ticket
 * The code follows existing style guidelines and best practices
 * Comments left are clear, useful, and mostly explain why instead of what.
+* Check for security implications of the PR
+* Make sure the PR does not contain sensitive information like secret keys or passwords or risk logging them
 * If the code introduces new processes and/or are major architecture changes, that they're documented in the README and/or guide as appropriate.
 * We try and stick with the 1 PR, 1 thesis rule in that each PR should accomplish one thing. If the PR is too big and unwieldy a reviewer might ask you to break it apart into smaller PRs. (Sometimes this is not feasible so please leave code comments to flag to reviewers areas you want special attention or to explain parts of the code).
 
