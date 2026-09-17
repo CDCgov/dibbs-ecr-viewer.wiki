@@ -23,7 +23,7 @@ CDC will continue maintaining the eCR Viewer as a secure and usable open-source 
 - Continuing security scans and providing security patches
 - Periodically updating critical components, including terminology and compatibility with changes to eCR CDA/HL7 standards
 
-Pull requests must align with the project’s [Product Vision](https://github.com/CDCgov/dibbs-ecr-viewer#product-vision) and meet its security, quality, and maintainability requirements. This maintenance commitment does not guarantee that every proposed change will be accepted or establish a response-time commitment.
+Pull requests must align with the project’s [Product Vision](https://github.com/CDCgov/dibbs-ecr-viewer#product-vision) and meet its security, quality, and maintainability requirements.
 
 ## Making code changes
 
