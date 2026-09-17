@@ -1,6 +1,8 @@
-Welcome to the DIBBs eCR viewer team!
+## Overview
 
-Before contributing, we encourage you to also read our [README](https://github.com/CDCgov/dibbs-ecr-viewer/blob/main/README.md), [eCR Viewer README](https://github.com/CDCgov/dibbs-ecr-viewer/blob/main/containers/ecr-viewer/README.md), and
+Welcome to the DIBBs eCR Viewer!
+
+At this time, the CDC only accepts contributions from members of the EpiTrax Consortium and other public health agencies. Before members from those organizations contribute, please read our [README](https://github.com/CDCgov/dibbs-ecr-viewer/blob/main/README.md), [eCR Viewer README](https://github.com/CDCgov/dibbs-ecr-viewer/blob/main/containers/ecr-viewer/README.md), and
 [code-of-conduct](https://github.com/CDCgov/dibbs-ecr-viewer/blob/main/docs/code-of-conduct.md)
 files, also found in this repository.
 
@@ -13,11 +15,17 @@ submitting a pull request or issue, you are agreeing to comply with this waiver
 of copyright interest and acknowledge that you have no expectation of payment,
 unless pursuant to an existing contract or agreement.
 
-## Starting to contribute code and documentation changes
+## Maintenance and community contributions
 
-- Before you get started, work with your onboarding buddy to find a good first issue. Please make sure this issue is not currently assigned to someone else
-- Once you select an issue, please discuss your idea for the fix or implementation with your buddy. It's possible that someone else may have a plan for the issue that the team has discussed, or that there's context you should know before starting implementation. There are often several ways to fix a problem, and it's essential to find the right approach before spending time on a pull request (PR) that can't be merged.
-- Once we've discussed your approach and everything looks good, we'll give you formal approval to begin development
+CDC will continue maintaining the eCR Viewer as a secure and usable open-source application. This includes:
+
+- Reviewing pull requests from the EpiTrax consortium or other jurisdictions
+- Continuing security scans and providing security patches
+- Periodically updating critical components, including terminology and compatibility with changes to eCR CDA/HL7 standards
+
+Pull requests must align with the project’s [Product Vision](https://github.com/CDCgov/dibbs-ecr-viewer#product-vision) and meet its security, quality, and maintainability requirements. This maintenance commitment does not guarantee that every proposed change will be accepted or establish a response-time commitment.
+
+## Making code changes
 
 ### Coding your changes
 
